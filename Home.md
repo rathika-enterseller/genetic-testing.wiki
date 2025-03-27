@@ -4,14 +4,14 @@ The existence of DNA (Deoxyribonucleic acid) and RNA (Ribonucleic acid) constitu
  
 ## Structural Differences Between DNA And RNA 
  
-Composition and Sugar Moieties 
+**Composition and Sugar Moieties**
  
-DNA: The molecule known as DNA bases its name on deoxyribose sugar being among its chemical compounds. 
+**DNA:** The molecule known as DNA bases its name on deoxyribose sugar being among its chemical compounds. 
 DNA molecules have a helical double-stranded formation that joins the two polynucleotide chains through hydrogen bond connections between DNA molecules containing complementary nucleotide base pairs (the adenine-thymine and guanine-cytosine pairings).
  
-RNA: RNA presents ribose sugar as its component but includes an extra hydroxyl group (-OH) attached to carbon atom number two because of the difference from deoxyribose. Single-stranded RNA exists in nature but develops complex secondary and tertiary shapes through self-folding processes.
+**RNA:** RNA presents ribose sugar as its component but includes an extra hydroxyl group (-OH) attached to carbon atom number two because of the difference from deoxyribose. Single-stranded RNA exists in nature but develops complex secondary and tertiary shapes through self-folding processes.
  
-Helical Structure 
+**Helical Structure** 
  
 DNA exists as a double helical structure that features two polynucleotide strands that wind into a right-handed spiral pattern. The two DNA strands exist in an antiparallel orientation because they move forward and backward at different points (5′ to 3′ and 3′ to 5′).
  
@@ -22,7 +22,7 @@ The primary state of RNA exists as a non-twisted soluble molecule. The processin
  
 Students at Class 12 education levels learn about DNA and RNA differences because they define genetic inheritance processes and protein synthesis methods: 
  
-Genetic Material 
+**Genetic Material**
  
 The majority of living organisms use DNA as their main genetic material which maintains hereditary information until the next generation appears.
  
@@ -32,9 +32,8 @@ One Difference Between DNA and RNA Is That
  
 DNA and RNA possess distinguished sugar structures that differentiate them:
  
-DNA contains sugar yet it lacks oxygen atoms at position two of its 2' carbon atom. The 2' position of ribose sugar in RNA features an extra-OH group.
- 
-Their biological systems function differently because of this structural difference which affects both overall stability as well as susceptibility to enzymes. 
+* DNA contains sugar yet it lacks oxygen atoms at position two of its 2' carbon atom. The 2' position of ribose sugar in RNA features an extra-OH group.
+* Their biological systems function differently because of this structural difference which affects both overall stability as well as susceptibility to enzymes. 
  
 ### DNA And RNA Difference Between Class 11 
  
@@ -48,11 +47,11 @@ Role in Protein Synthesis: DNA as the blueprint for protein synthesis and RNA as
  
 Functional Differences: Though the primary differences between DNA and RNA are structural, there is an equally important point of functional difference between DNA and RNA. 
  
-Beyond the fact that DNA has been prominently known as the hereditary blueprint, it also performs the role of ensuring faithful transmission or replication of genetic material during cell division, without which continuity of the genetic material from one generation to the next cannot be guaranteed. 
+* Beyond the fact that DNA has been prominently known as the hereditary blueprint, it also performs the role of ensuring faithful transmission or replication of genetic material during cell division, without which continuity of the genetic material from one generation to the next cannot be guaranteed. 
 
-RNA, however, has a much wider spectrum of functionality. A good example is in which RNA will be discussed as that which translates a message coded in mRNA into corresponding amino acids in the creation of proteins.
+* RNA, however, has a much wider spectrum of functionality. A good example is in which RNA will be discussed as that which translates a message coded in mRNA into corresponding amino acids in the creation of proteins.
 
-RNA molecules are being more and more recognized as agents that regulate gene expression and manipulate activities in the cell. Non-coding RNAs (ncRNAs), microRNAs, and long non-coding RNAs (lncRNAs) can regulate transcriptional and post-transcriptional gene expression, thus operating in various biological pathways from development to disease. 
+* RNA molecules are being more and more recognized as agents that regulate gene expression and manipulate activities in the cell. Non-coding RNAs (ncRNAs), microRNAs, and long non-coding RNAs (lncRNAs) can regulate transcriptional and post-transcriptional gene expression, thus operating in various biological pathways from development to disease. 
 
 It is this kind of understanding into finding dynamic molecules that live for life: DNA and RNA. 
 
@@ -62,7 +61,7 @@ Although allusively different in both structure and function, the intertwined ro
  
 Through the study of DNA and RNA, [genetic testing](https://www.genetictesting.co.in/types-of-genetic-testing/) has broadened the field of genetic diagnostics into the realm of personal medicine. Here is how they come into the consideration of genetic testing: 
 
-**DNA Genetic Testing **
+**DNA Genetic Testing**
 
 DNA just, which contains the blueprint of genetic information for almost all kinds of organisms, can be said to be the basis of these tests. Techniques to read and interpret the genetic code encoded in the DNA include PCR, polymerase chain reaction, and DNA sequencing. 
 
